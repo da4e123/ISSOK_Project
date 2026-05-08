@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-#### Timesheet Management System is a web application developed in Laravel that enables employees to log their working hours while allowing managers to review, approve, or reject submitted work logs. The system is designed to simplify time tracking, improve transparency, and provide efficient management of employee work records.
+#### Timesheet Management System is a web application developed in Laravel that enables employees to log their working hours while allowing managers to review, approve, or reject submitted work logs. The system also provides managers with dashboard statistics, project overviews, and detailed insights into employee activities and project progress. The system is designed to simplify time tracking, improve transparency, and provide efficient management of employee work records.
 
 ## 🚀 Features
 ### 👨‍💼 Employee Features
